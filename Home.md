@@ -1,7 +1,7 @@
 Welcome to the CharEngine wiki!
 
 # Chad Engine
-Chad Engine is an implementation of a *simple* software renderer.   # ## ### 
+Chad Engine is an implementation of a *simple* software renderer.    
 Features:
 - Textures
 - Transparency
